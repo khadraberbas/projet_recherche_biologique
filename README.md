@@ -1,1 +1,1 @@
-# Recherche sur la Croissance Bacterienne
+# Recherche sur la Croissance Bactérienne
